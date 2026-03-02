@@ -34,11 +34,3 @@ public:
           }
       }
 };
-int main(){
-    Vector<int> A(2);
-    Vector<char> B(2);
-    
-    A.print();
-    A = B;
-    A.print();
-}
